@@ -1,4 +1,6 @@
-<img width="1024" height="500" alt="download (1)" src="https://github.com/user-attachments/assets/ad555d7d-0d61-4761-94dd-d24166810039" />
+<img width="1024" height="500" alt="WOD Timer" src="https://github.com/user-attachments/assets/ad555d7d-0d61-4761-94dd-d24166810039" />
+
+<img width="1024" height="500" alt="WOD Cam" src="https://github.com/user-attachments/assets/ea242b9b-64b1-48d4-a95a-469284214c90" />
 
 # WOD Applications
 
