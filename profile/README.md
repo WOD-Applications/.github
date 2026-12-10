@@ -1,6 +1,7 @@
-<img width="1024" height="500" alt="WOD Timer" src="https://github.com/user-attachments/assets/ad555d7d-0d61-4761-94dd-d24166810039" />
+<img width="1024" height="500" alt="ChatGPT Image Dec 10, 2026, 04_57_25 PM" src="https://github.com/user-attachments/assets/7603dd9f-e5fb-4d7f-9a62-e47b83843390" />
 
-<img width="1024" height="500" alt="WOD Cam" src="https://github.com/user-attachments/assets/ea242b9b-64b1-48d4-a95a-469284214c90" />
+<img width="1024" height="500" alt="ChatGPT Image Dec 10, 2026, 04_57_34 PM" src="https://github.com/user-attachments/assets/01c67373-0fe0-4dd8-904e-66ef332bb17d" />
+
 
 # WOD Applications
 
